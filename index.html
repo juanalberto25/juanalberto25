@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Investigación Escolar - Abigail Ortiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== MENÚ SUPERIOR ===== -->
+  <nav class="navbar">
+    <div class="logo">Proyecto Escolar</div>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#tema">Tema</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#creditos">Créditos</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== PORTADA ===== -->
+  <header class="hero" id="inicio">
+    <img src="css/portada.jpg" alt="Portada del proyecto" class="hero-img">
+    <div class="hero-text">
+      <h1>Investigación Escolar</h1>
+      <p>Realizada por la estudiante <strong>Abigail Ortiz</strong><br>
+      2°B - Liceo José Joaquín Pérez<br>
+      San Pedro de Macorís</p>
+      <button class="btn-primario" onclick="scrollToSection('tema')">Ver más</button>
+    </div>
+  </header>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main class="contenido">
+    <section id="tema">
+      <h2>Tema de la Investigación</h2>
+      <p>
+        En esta sección se presenta el tema central de la investigación, sus objetivos y la importancia que tiene dentro del contexto académico del Liceo José Joaquín Pérez.
+      </p>
+      <button onclick="mostrarDetalles()">Ver detalles</button>
+      <div id="detalles" class="oculto">
+        <p>
+          Esta investigación busca fomentar el pensamiento crítico, el trabajo en equipo y el uso de tecnologías aplicadas al aprendizaje.
+        </p>
+      </div>
+    </section>
+
+    <section id="resultados">
+      <h2>Resultados y Conclusiones</h2>
+      <p>
+        Los resultados obtenidos reflejan el esfuerzo de la estudiante por aplicar los conocimientos adquiridos durante el proceso formativo.
+      </p>
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer id="creditos">
+    <p>© 2025 - Proyecto escolar realizado por Abigail Ortiz | Liceo José Joaquín Pérez</p>
+  </footer>
+
+  <script>
+    function mostrarDetalles() {
+      const detalles = document.getElementById("detalles");
+      detalles.classList.toggle("oculto");
+    }
+
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

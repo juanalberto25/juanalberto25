@@ -1,0 +1,151 @@
+/* ======== GENERAL ======== */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc;
+  color: #333;
+}
+
+/* ======== NAVBAR ======== */
+.navbar {
+  background-color: #002244;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.navbar .logo {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin-left: 25px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #00aaff;
+}
+
+/* ======== PORTADA ======== */
+.hero {
+  margin-top: 60px; /* espacio por el menú */
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: brightness(75%);
+  margin: 0 auto;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.8);
+}
+
+.hero-text h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.3em;
+}
+
+/* ======== BOTÓN PRINCIPAL ======== */
+.btn-primario {
+  background: linear-gradient(135deg, #0077cc, #00aaff);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.btn-primario:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 150, 255, 0.4);
+}
+
+/* ======== CONTENIDO ======== */
+main.contenido {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #004080;
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 5px;
+}
+
+/* ======== BOTONES ======== */
+button {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* ======== ANIMACIONES ======== */
+.oculto {
+  display: none;
+  margin-top: 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ======== FOOTER ======== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #002244;
+  color: white;
+  margin-top: 40px;
+  font-size: 0.9em;
+}
